@@ -1,6 +1,6 @@
 <h3>👋 안녕하세요!</h3>
 <p> 새로운 기술과 도전을 통해 적극적으로 해결책을 찾는 개발자 정수빈입니다.</p>
-<p> 웹 프론트엔드 개발자를 목표로 하고 있습니다.</p>
+<p> SW 개발자를 목표로 하고 있습니다.</p>
 <br/>
 <h3>Contact</h3>
 <p>
@@ -12,15 +12,6 @@
   </a>
 </p>
 <h3>Stack</h3>
-<h4>Front</h4>
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Zustand-333333?style=flat&logo=Zustand&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React Query-FF4154?style=flat&logo=reactquery&logoColor=white"/>
-</p>
 <h4>Back</h4>
 <p>
   <img src="https://img.shields.io/badge/Java-333333?style=flat&logo=openjdk&logoColor=white"/>
@@ -33,6 +24,15 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"/>
   <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white"/>
+</p>
+<h4>Front</h4>
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Zustand-333333?style=flat&logo=Zustand&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React Query-FF4154?style=flat&logo=reactquery&logoColor=white"/>
 </p>
 <h4>Infra</h4>
 <p>
